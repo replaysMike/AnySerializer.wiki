@@ -13,6 +13,12 @@ var person = new Person {
 ```
 
 ## AnySerializer
+**58** bytes
+
+```csharp
+var bytes = person.Serialize(SerializationOptions.Compact);
+```
+
 **70** bytes
 
 ```csharp
