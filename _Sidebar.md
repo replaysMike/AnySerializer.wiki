@@ -6,3 +6,4 @@ Basics
 
 Advanced
 * [Embedded Type Maps](https://github.com/replaysMike/AnySerializer/wiki/Embedded-Type-Maps)
+* [Data Size Comparison](https://github.com/replaysMike/AnySerializer/wiki/Data-Size-Comparison)
