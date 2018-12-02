@@ -1,4 +1,4 @@
-# Welcome to the AnySerializer
+# Welcome to AnySerializer
 Welcome to the official AnySerializer documentation wiki! In here, you will find a few snippets and further information about AnySerializer. You may want to read the introductory [README](https://github.com/replaysMike/AnySerializer/blob/master/README.md) before continuing for basic usage examples.
 
 ## Installation
