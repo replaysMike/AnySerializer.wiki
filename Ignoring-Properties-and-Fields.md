@@ -15,7 +15,7 @@ public class MyComplexObject
 
 ### Disabling attribute ignores
 
-It may be desired to ignore attributes when performing serialization, especially in scenarios with pre-existing attributes put in place for other reasons. To disable ignore attributes from being checked:
+It may be desired to ignore attributes when performing serialization, especially in scenarios with pre-existing attributes put in place for other reasons. To disable ignore attributes from being serialized/deserialized:
 
 ```csharp
 var originalObject = new MyComplexObject(1, "A string");
