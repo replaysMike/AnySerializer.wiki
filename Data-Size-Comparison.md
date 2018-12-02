@@ -58,6 +58,7 @@ var bytes = person.Serialize();
 
 ## ProtoBuf
 ProtoBuf requires very little additional data to store information, because it doesn't need to store any type data with the header. It does however require at least minimal attribute decoration through the use of `[ProtoContract]` and `[ProtoMember]`.
+
 **32** bytes
 
 ```csharp
