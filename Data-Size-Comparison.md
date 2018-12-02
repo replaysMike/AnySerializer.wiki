@@ -13,7 +13,7 @@ var person = new Person {
 ```
 
 ## AnySerializer
-On large objects, you can gain significantly by enabling Compress mode, however it is of little use on small objects.
+On large objects, you can gain significantly by enabling [Compression mode](https://github.com/replaysMike/AnySerializer/wiki/Compression-Mode), however it is of little use on small objects.
 
 **59** bytes (Compact mode)
 
