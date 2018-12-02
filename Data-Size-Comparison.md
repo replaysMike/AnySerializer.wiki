@@ -22,6 +22,7 @@ var bytes = person.Serialize(SerializerOptions.Compact);
 ```
 
 Data stored:
+```
 `[settings] 1 byte`
 Person
 `[objectTypeId] 1 byte`
@@ -47,6 +48,7 @@ Person
     `[length] 2 bytes`
     `[objectReferenceId] 2 bytes`
     Line2, 12 bytes
+```
 
 **71** bytes (Standard mode)
 
@@ -66,13 +68,16 @@ using (var stream = new MemoryStream())
   bytes = stream.ToArray();
 }
 ```
+
 Data stored:
+```
 `[length] 4 bytes`
 Id, 4 bytes
 Name, 5 bytes
 Address
 Line1, 7 bytes
 Line2, 12 bytes
+```
 
 ## BinaryFormatter
 **414** bytes
