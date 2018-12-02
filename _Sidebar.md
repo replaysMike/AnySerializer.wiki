@@ -5,3 +5,4 @@ Basics
 * [Ignore Property/Field](https://github.com/replaysMike/AnySerializer/wiki/Ignoring-Properties-and-Fields)
 
 Advanced
+* [Embedded Type Maps](https://github.com/replaysMike/AnySerializer/wiki/Embedded-Type-Maps)
