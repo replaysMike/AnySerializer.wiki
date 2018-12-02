@@ -21,6 +21,33 @@ On large objects you can gain significantly by enabling [Compression mode](https
 var bytes = person.Serialize(SerializerOptions.Compact);
 ```
 
+Data stored:
+`[settings] 1 byte`
+- Person
+`[objectTypeId] 1 byte`
+`[length] 2 bytes`
+`[objectReferenceId] 2 bytes`
+  `[objectTypeId] 1 byte`
+  `[length] 2 bytes`
+  `[objectReferenceId] 2 bytes`
+  - Id, 4 bytes
+  `[objectTypeId] 1 byte`
+  `[length] 2 bytes`
+  `[objectReferenceId] 2 bytes`
+  - Name, 5 bytes
+`[objectTypeId] 1 byte`
+`[length] 2 bytes`
+`[objectReferenceId] 2 bytes`
+  - Address
+    `[objectTypeId] 1 byte`
+    `[length] 2 bytes`
+    `[objectReferenceId] 2 bytes`
+    - Line1, 7 bytes
+    `[objectTypeId] 1 byte`
+    `[length] 2 bytes`
+    `[objectReferenceId] 2 bytes`
+    - Line2, 12 bytes
+
 **71** bytes (Standard mode)
 
 ```csharp
@@ -28,6 +55,7 @@ var bytes = person.Serialize();
 ```
 
 ## ProtoBuf
+ProtoBuf requires very little additional data to store information, because it doesn't need to store any type data with the header. It does however require at least minimal attribute decoration through the use of `[ProtoContract]` and `[ProtoMember]`.
 **32** bytes
 
 ```csharp
@@ -38,6 +66,13 @@ using (var stream = new MemoryStream())
   bytes = stream.ToArray();
 }
 ```
+Data stored:
+`[length] 4 bytes`
+Id, 4 bytes
+Name, 5 bytes
+Address
+Line1, 7 bytes
+Line2, 12 bytes
 
 ## BinaryFormatter
 **414** bytes
