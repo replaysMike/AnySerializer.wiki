@@ -16,7 +16,7 @@ var person = new Person {
 **58** bytes (Compact mode)
 
 ```csharp
-var bytes = person.Serialize(SerializationOptions.Compact);
+var bytes = person.Serialize(SerializerOptions.Compact);
 ```
 
 **70** bytes (Standard mode)
