@@ -12,6 +12,10 @@ var person = new Person {
 };
 ```
 
+AnySerializer: 59 bytes
+ProtoBuf: 32 bytes
+BinaryFormatter: 414 bytes
+
 ## AnySerializer
 On large objects you can gain significantly by enabling [Compression mode](https://github.com/replaysMike/AnySerializer/wiki/Compression-Mode), however it is of little use on small objects.
 
