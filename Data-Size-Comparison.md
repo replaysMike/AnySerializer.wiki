@@ -60,6 +60,35 @@ Person
 var bytes = person.Serialize();
 ```
 
+Data stored:
+```
+`[settings] 1 byte`
+Person
+`[objectTypeId] 1 byte`
+`[length] 4 bytes`
+`[objectReferenceId] 2 bytes`
+  `[objectTypeId] 1 byte`
+  `[length] 4 bytes`
+  `[objectReferenceId] 2 bytes`
+  Id, 4 bytes
+  `[objectTypeId] 1 byte`
+  `[length] 4 bytes`
+  `[objectReferenceId] 2 bytes`
+  Name, 5 bytes
+`[objectTypeId] 1 byte`
+`[length] 4 bytes`
+`[objectReferenceId] 2 bytes`
+  Address
+    `[objectTypeId] 1 byte`
+    `[length] 4 bytes`
+    `[objectReferenceId] 2 bytes`
+    Line1, 7 bytes
+    `[objectTypeId] 1 byte`
+    `[length] 4 bytes`
+    `[objectReferenceId] 2 bytes`
+    Line2, 12 bytes
+```
+
 ## ProtoBuf
 ProtoBuf requires very little additional data to store information, because it doesn't need to store any type data with the header. It does however require at least minimal attribute decoration through the use of `[ProtoContract]` and `[ProtoMember]`.
 
