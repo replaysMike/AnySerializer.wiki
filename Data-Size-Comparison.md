@@ -19,7 +19,7 @@ var person = new Person {
 var bytes = person.Serialize(SerializerOptions.Compact);
 ```
 
-**70** bytes (Standard mode)
+**71** bytes (Standard mode)
 
 ```csharp
 var bytes = person.Serialize();
