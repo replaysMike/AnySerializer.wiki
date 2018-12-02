@@ -23,30 +23,30 @@ var bytes = person.Serialize(SerializerOptions.Compact);
 
 Data stored:
 `[settings] 1 byte`
-- Person
+Person
 `[objectTypeId] 1 byte`
 `[length] 2 bytes`
 `[objectReferenceId] 2 bytes`
   `[objectTypeId] 1 byte`
   `[length] 2 bytes`
   `[objectReferenceId] 2 bytes`
-  - Id, 4 bytes
+  Id, 4 bytes
   `[objectTypeId] 1 byte`
   `[length] 2 bytes`
   `[objectReferenceId] 2 bytes`
-  - Name, 5 bytes
+  Name, 5 bytes
 `[objectTypeId] 1 byte`
 `[length] 2 bytes`
 `[objectReferenceId] 2 bytes`
-  - Address
+  Address
     `[objectTypeId] 1 byte`
     `[length] 2 bytes`
     `[objectReferenceId] 2 bytes`
-    - Line1, 7 bytes
+    Line1, 7 bytes
     `[objectTypeId] 1 byte`
     `[length] 2 bytes`
     `[objectReferenceId] 2 bytes`
-    - Line2, 12 bytes
+    Line2, 12 bytes
 
 **71** bytes (Standard mode)
 
