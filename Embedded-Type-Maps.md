@@ -8,3 +8,5 @@ var restoredObject = Serializer.Deserialize<SomeComplexTypeWithDeepStructure>(by
 ```
 
 Deserialization will detect the type maps automatically and understand how to deserialize the structure.
+
+**Important note:** If deserializing in a different process or machine, the deserializer needs to have access to the assembly containing the type otherwise deserialization will not be possible.
