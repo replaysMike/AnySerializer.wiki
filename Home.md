@@ -17,6 +17,9 @@ The only dependencies AnySerializer has is for Newtonsoft.Json and that's purely
 Performance
 AnySerializer has not yet been optimized for performance and that is planned shortly. The core ideology behind AnySerializer was to support a wide range of serialization challenges rather than being super fast. It's a tool to solve problems.
 
+## Alternatives
+There are other serialization options out there such as [ProtoBuf](https://github.com/mgravell/protobuf-net), and Microsoft's built-in [BinaryFormatter](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.serialization.formatters.binary.binaryformatter). Both are good options if they fit your needs, especially ProtoBuf which is much higher performance. I built this library because there are limitations with both libraries that made them difficult to use in large pre-existing codebases, and don't support certain scenarios such as serializing classes that reference interfaced types (ProtoBuf has _some_ support for this using ProtoInclude). They both also require at least minimal decoration of your classes in order to perform serialization. AnySerializer requires no decoration out of the box and can understand complicated schema arrangements.
+
 ## Getting Started
 Getting started with AnySerializer is very simple:
 
